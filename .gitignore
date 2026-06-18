@@ -1,0 +1,2 @@
+# Rendered QA artifacts (regenerable via scripts/render-playwright.mjs or render.sh)
+examples/**/*-png/
