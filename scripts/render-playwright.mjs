@@ -19,7 +19,8 @@ const out = process.argv[4] || `${dirname(abs)}/${stem}-png`;
 mkdirSync(out, { recursive: true });
 
 const browser = await chromium.launch({ args: ['--no-sandbox'] });
-const page = await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
+const scale = parseFloat(process.env.SCALE || '1');
+const page = await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: scale });
 const url = pathToFileURL(abs).href;
 for (let i = 1; i <= count; i++) {
   await page.goto(`${url}#/${i}`, { waitUntil: 'networkidle' });
