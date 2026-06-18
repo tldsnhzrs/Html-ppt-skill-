@@ -1,0 +1,30 @@
+/* theme: eco-green — 环保森林绿（适合环境工程 / 循环经济 / 可持续主题） */
+:root{
+  --bg:#ffffff;
+  --bg-soft:#f3f8f3;
+  --surface:#ffffff;
+  --surface-2:#eef4ee;
+  --border:rgba(20,60,35,.12);
+  --border-strong:rgba(20,60,35,.26);
+  --text-1:#13241a;
+  --text-2:#41584a;
+  --text-3:#7b8d82;
+  --accent:#2f7d4f;      /* forest green */
+  --accent-2:#1f8f86;    /* eucalyptus teal */
+  --accent-3:#c79a2e;    /* amber spot */
+  --good:#2f9e54;
+  --warn:#d99a1f;
+  --bad:#c2553d;         /* terracotta — for hazards / negatives */
+  --grad:linear-gradient(135deg,#2f7d4f,#1f8f86 58%,#46ab6f);
+  --grad-soft:linear-gradient(135deg,#e7f3ea,#e2f1ee 58%,#edf6ea);
+  --radius:16px;--radius-sm:10px;--radius-lg:24px;
+  --shadow:0 10px 28px rgba(24,60,38,.08), 0 2px 6px rgba(24,60,38,.04);
+  --shadow-lg:0 24px 60px rgba(24,60,38,.14), 0 6px 16px rgba(24,60,38,.06);
+  --font-sans:'Inter','Noto Sans SC',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;
+  --font-serif:'Playfair Display','Noto Serif SC',Georgia,serif;
+  --font-display:'Playfair Display','Noto Serif SC','Inter','Noto Sans SC',serif;
+}
+body{font-family:var(--font-sans)}
+h1.title,.h1,h2.title,.h2{font-family:var(--font-display);font-weight:700}
+.kicker{color:var(--accent)}
+.card-accent{border-top:3px solid var(--accent)}
